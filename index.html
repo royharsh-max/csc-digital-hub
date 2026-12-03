@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CSC Digital Hub - Government and Digital Services Directory">
+
+    <title>CSC Digital Hub | Digital Services Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>CSC DIGITAL HUB</h1>
+                <p>Your Digital Service Directory</p>
+            </div>
+
+            <a href="admin.html" class="admin-link">Admin Panel</a>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#categories">Categories</a>
+        <a href="#schemes">Government Schemes</a>
+        <a href="#updates">Latest Updates</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+        <button id="themeToggle" class="nav-button" type="button">
+            🌙 Dark Mode
+        </button>
+
+        <button id="showFavorites" class="nav-button" type="button">
+            ⭐ Favorites
+        </button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <h2>Welcome to CSC Digital Hub</h2>
+
+        <p>All Important Digital & Government Services at One Place</p>
+
+        <div class="search-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search PAN, Aadhaar, Certificate..."
+                autocomplete="off"
+            >
+
+            <div id="searchResults"></div>
+        </div>
+
+        <p class="hero-note">
+            Search your required service and visit its official website.
+        </p>
+
+        <div id="dateTime"></div>
+
+    </section>
+
+    <!-- MAIN SERVICES -->
+    <main id="services">
+
+        <h2 class="section-title">Popular Services</h2>
+
+        <p class="section-description">
+            Frequently used government and digital services.
+        </p>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>PAN Card</h3>
+                <p>Apply and access PAN related services.</p>
+                <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Aadhaar Services</h3>
+                <p>Aadhaar information and official services.</p>
+                <a href="https://uidai.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Jati Praman Patra</h3>
+                <p>Bihar caste certificate services.</p>
+                <a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Aawasiya Praman Patra</h3>
+                <p>Bihar residential certificate services.</p>
+                <a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Aay Praman Patra</h3>
+                <p>Bihar income certificate services.</p>
+                <a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Voter ID</h3>
+                <p>Voter registration and electoral services.</p>
+                <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Vahan Services</h3>
+                <p>Vehicle registration and transport services.</p>
+                <a href="https://parivahan.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Driving Licence</h3>
+                <p>Driving licence and learner licence services.</p>
+                <a href="https://sarathi.parivahan.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>DigiLocker</h3>
+                <p>Access and manage digital documents.</p>
+                <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Passport</h3>
+                <p>Passport application and related services.</p>
+                <a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>EPFO</h3>
+                <p>Employee provident fund information and services.</p>
+                <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Ayushman Bharat</h3>
+                <p>Official health scheme information and portal.</p>
+                <a href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Bihar Ration Card</h3>
+                <p>Bihar food and public distribution services.</p>
+                <a href="https://epds.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>PM Kisan</h3>
+                <p>Farmer scheme information and beneficiary services.</p>
+                <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>Income Tax</h3>
+                <p>Income tax e-filing and taxpayer services.</p>
+                <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+            <div class="card">
+                <h3>National Scholarship</h3>
+                <p>Scholarship application and student services.</p>
+                <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+            </div>
+
+        </div>
+    </main>
+
+<!-- IMAGE TO PDF TOOL -->
+<section id="imageToPdf" class="info-section">
+
+    <h2 class="section-title">Image to PDF Converter</h2>
+
+    <p class="section-description">
+        Convert JPG, JPEG and PNG Photos into PDF
+    </p>
+
+    <div class="converter-box">
+
+        <input
+            type="file"
+            id="imageFiles"
+            accept="image/jpeg,image/png"
+            multiple
+        >
+
+        <div id="imagePreview"></div>
+
+        <button id="convertToPdf" type="button">
+            Convert to PDF
+        </button>
+
+        <p id="converterMessage"></p>
+
+    </div>
+
+</section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="info-section">
+
+        <h2 class="section-title">Service Categories</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <h3>Identity Documents</h3>
+                <p>PAN Card, Aadhaar, Voter ID and Passport.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Bihar Certificates</h3>
+                <p>Caste, Income and Residence Certificates.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Transport Services</h3>
+                <p>Driving Licence and Vehicle Registration.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Banking & Finance</h3>
+                <p>Public information about financial services.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Education</h3>
+                <p>Scholarships and student related services.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Digital Documents</h3>
+                <p>DigiLocker and other document services.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GOVERNMENT SCHEMES -->
+    <section id="schemes" class="info-section">
+
+        <h2 class="section-title">Government Schemes</h2>
+
+        <div class="scheme-grid">
+
+            <div class="scheme-card">
+                <h3>PM Kisan Samman Nidhi</h3>
+                <p>Official information for eligible farmers.</p>
+                <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">Know More</a>
+            </div>
+
+            <div class="scheme-card">
+                <h3>Ayushman Bharat</h3>
+                <p>Information about health coverage and eligibility.</p>
+                <a href="https://pmjay.gov.in/" target="_blank" rel="noopener noreferrer">Know More</a>
+            </div>
+
+            <div class="scheme-card">
+                <h3>PM Awas Yojana</h3>
+                <p>Housing scheme information and official updates.</p>
+                <a href="https://pmaymis.gov.in/" target="_blank" rel="noopener noreferrer">Know More</a>
+            </div>
+
+            <div class="scheme-card">
+                <h3>National Scholarship Portal</h3>
+                <p>Government scholarship information for students.</p>
+                <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">Know More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LATEST UPDATES -->
+    <section id="updates" class="info-section">
+
+        <h2 class="section-title">Latest Updates & Notices</h2>
+
+        <div class="notice-box">
+
+            <div class="notice">
+                <strong>Important:</strong>
+                Always check official websites for latest application dates and rules.
+            </div>
+
+            <div class="notice">
+                <strong>CSC Users:</strong>
+                Use authorized CSC operator services and your own official login.
+            </div>
+
+            <div class="notice">
+                <strong>Public Notice:</strong>
+                Never share your OTP, password or banking PIN with anyone.
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="info-section">
+
+        <h2 class="section-title">About CSC Digital Hub</h2>
+
+        <p>
+            CSC Digital Hub is an independent digital service directory.
+            Our aim is to make useful government portals, digital services,
+            schemes and public information easier to find in one place.
+        </p>
+
+        <p>
+            This website is not an official government website and is not
+            affiliated with CSC e-Governance Services India Limited or any
+            government department.
+        </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="info-section">
+
+        <h2 class="section-title">Contact & Feedback</h2>
+
+        <p>
+            Have a suggestion or found an incorrect service link?
+            Contact the website administrator.
+        </p>
+
+        <p>Email: Add your contact email here</p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>CSC DIGITAL HUB</h3>
+
+        <p>Independent Digital Service Directory</p>
+
+        <p>
+            © <span id="currentYear">2026</span> CSC Digital Hub.
+            All Rights Reserved.
+        </p>
+
+        <p class="disclaimer">
+            We provide links to public official portals for convenience.
+            Always verify information on the respective official website.
+        </p>
+
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" type="button" title="Back to Top">
+        ↑
+    </button>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+    <script src="javascript.js"></script>
+
+</body>
+</html>
